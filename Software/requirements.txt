@@ -1,0 +1,5 @@
+pyserial
+pandas
+xgboost
+numpy
+scikit-learn
