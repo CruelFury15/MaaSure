@@ -1,22 +1,27 @@
 # Python
-.venv/
-Software/Model/.venv/
-__pycache__/
+**/__pycache__/
 *.pyc
 *.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model binaries (regenerate via training notebooks)
+*.joblib
+*.pkl
+
+# Third-party drivers (download separately)
+CP210 Manager/
+driver*/
+
+# Jupyter
 .ipynb_checkpoints/
 
-# Model files — secondary/reproducible via notebooks
-Software/Model/maasure_hardware_model.joblib
-Software/Model/hardware_features.pkl
-Software/Model/model_features.pkl
-
-# Secondary inference script
-Software/src/inference_bridge_simple.py
-
-# PlatformIO build cache
-Test/.pio/build/
-Test/.pio/libdeps/
+# PlatformIO
+Test/.pio/
 
 # OS
 .DS_Store
